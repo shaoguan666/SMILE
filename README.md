@@ -8,6 +8,15 @@ This repository is derived from SMART and keeps the public release surface small
 the SMART backbone, SMILE-Lean, data preprocessing/loading utilities, audited
 missingness analysis, and reproducible experiment runners.
 
+## Supplementary Material
+
+The supplementary material for the AAAI-27 paper "SMILE: Learning from
+Patient-Specific Observation Geometry in Sparse Clinical Time Series" is
+available here: [docs/SMILE_AAAI27_supplement.pdf](docs/SMILE_AAAI27_supplement.pdf).
+It contains the supplementary method details and proofs, the patient-level
+observation-geometry audit, full ablation and operating-point tables, the
+baseline reproduction protocol, and the analyses added for the final version.
+
 ## Setup
 
 ```bash
